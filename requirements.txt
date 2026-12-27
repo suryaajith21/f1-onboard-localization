@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+pyarrow
+scipy>=1.11
+torch>=2.2
+torchvision
+opencv-python-headless
+Pillow
